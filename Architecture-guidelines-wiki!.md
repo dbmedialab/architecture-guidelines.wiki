@@ -1,5 +1,3 @@
-# Architecture guidelines wiki!
-
 
 ## Guidelines
 These are guidelines, each new project should follow the guidelines here, if you see no reasons to do something else. If you do see reason to test out a new library, or you feel that these guidelines is not right for your app, talk to other member of the team and discuss. If you agree, apart from these guidelines.
