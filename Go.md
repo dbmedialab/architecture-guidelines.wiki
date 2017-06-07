@@ -11,23 +11,27 @@
 
 - Router
   - Gorilla Mux
-  - HTTPRouter
+- Konfigurasjon
+  - Viper
+  - os.Flags / os.GetEnv (custom)
+- Metrics/Monitorering
+  - Prometheus go client
 - Databasedriver
   - https://github.com/go-sql-driver/mysql
   - https://github.com/lib/pq
 - ORM?
-  - Nei? (sqlx)
+  - Nei? 
+  - Rene SQL statements med sqlx
 - Templating?
   - Innebygd (html/template, text/template)
-  - https://github.com/gobuffalo/plush
-- GRPC?
+- GRPC (tenke på senere)
   - Med https://github.com/grpc-ecosystem/grpc-gateway
 - Rammeverk?
-  - Nei?
-  - Gobuffalo
+  - Nei
 
 Links:
 
 https://github.com/golang/go/wiki/CodeReviewComments
+
 http://golang.org/doc/effective_go.html
 
