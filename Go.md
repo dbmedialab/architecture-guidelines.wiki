@@ -12,9 +12,7 @@
 - Router
   - Gorilla Mux
 - Konfigurasjon
-  - [Viper](https://github.com/spf13/viper)
-    - .env i utvikling
-    - ENV i prod
+  - [Godotenv](https://github.com/joho/godotenv)
 - Metrics/Monitorering
   - Prometheus go client
 - Databasedriver
