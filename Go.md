@@ -12,7 +12,7 @@
 - Router
   - Gorilla Mux
 - Konfigurasjon
-  - Viper
+  - [Viper](https://github.com/spf13/viper)
   - os.Flags / os.GetEnv (custom)
 - Metrics/Monitorering
   - Prometheus go client
