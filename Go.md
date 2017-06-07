@@ -13,7 +13,8 @@
   - Gorilla Mux
 - Konfigurasjon
   - [Viper](https://github.com/spf13/viper)
-  - os.Flags / os.GetEnv (custom)
+    - .env i utvikling
+    - ENV i prod
 - Metrics/Monitorering
   - Prometheus go client
 - Databasedriver
