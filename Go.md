@@ -15,6 +15,8 @@
   - [Godotenv](https://github.com/joho/godotenv)
 - Metrics/Monitorering
   - Prometheus go client
+- Logging
+  - Stdout/stderr
 - Databasedriver
   - https://github.com/go-sql-driver/mysql
   - https://github.com/lib/pq
