@@ -36,7 +36,7 @@
 **Prosjektstruktur**
 - `/github.com/dbmedialab/project/`
   - `/cmd/[service]/` (Binary files `package main`)
-  - `/proto/` (Protobuf files)
+  - `/proto/` (GRPC Protobuf files)
   - `/service/` (generated GRPC service files)
   - `/client/` (generated GRPC client files)
   - `/` Package files
