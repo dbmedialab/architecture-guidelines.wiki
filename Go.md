@@ -16,7 +16,8 @@
 - Metrics/Monitorering
   - Prometheus go client
 - Logging
-  - Stdout/stderr
+  - Stderr: produksjonslogg, `log.SetFlags(log.Llongfile)`
+  - Stdout: debuglogg: `fmt`
 - Databasedriver
   - https://github.com/go-sql-driver/mysql
   - https://github.com/lib/pq
