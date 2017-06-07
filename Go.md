@@ -27,6 +27,8 @@
   - Med https://github.com/grpc-ecosystem/grpc-gateway
 - Rammeverk?
   - Nei
+- Testing
+  - Innebygd: https://godoc.org/testing
 
 Links:
 
