@@ -9,6 +9,8 @@
 
 **Diskusjon**
 
+- Dependencies
+  - Vendoring (https://github.com/golang/dep)
 - Router
   - Gorilla Mux
 - Konfigurasjon
