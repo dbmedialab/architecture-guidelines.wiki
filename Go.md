@@ -34,12 +34,12 @@
   - Innebygd: https://godoc.org/testing
 
 **Prosjektstruktur**
-- /github.com/dbmedialab/project/
-  - /cmd/[service]/ (main.go) (Binary files `package main`)
-  - /proto/ (Protobuf files)
-  - /service/ (generated GRPC service files)
-  - /client/ (generated GRPC client files)
-  - / Package files
+- `/github.com/dbmedialab/project/`
+  - `/cmd/[service]/` (Binary files `package main`)
+  - `/proto/` (Protobuf files)
+  - `/service/` (generated GRPC service files)
+  - `/client/` (generated GRPC client files)
+  - `/` Package files
 
 Only create new sub packages when there are at least 3 types that fits into the package scope.
 
