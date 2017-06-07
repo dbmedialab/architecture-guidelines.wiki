@@ -9,7 +9,7 @@ For the API's we want to use Go. Go have gotten a lot of attentions, and we have
 For the webapps we are using node, to get an isomorhpic approche and be able to reuse code on both the server and client 
 
 
-##TODO:
+## TODO
 
 * 12factor.net
 * CI: wercker
